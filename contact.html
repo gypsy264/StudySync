@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Started – StudySync</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-mark">S</div>
+      StudySync
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="product.html">Product</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="btn btn-primary nav-cta active">Get Started Free</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="contact-hero">
+  <div class="container">
+    <span class="section-label">Get Started</span>
+    <h1>Download free. Study better.</h1>
+    <p style="font-size:1.1rem;max-width:500px;margin-top:12px;">
+      Join thousands of students already using StudySync. Free to download, free forever. Pro for when you need more.
+    </p>
+  </div>
+</section>
+
+<!-- DOWNLOAD + CONTACT GRID -->
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- LEFT: Info -->
+      <div class="contact-info">
+        <h2>Ready to replace 4 apps with one?</h2>
+        <p>Download StudySync from the App Store or Google Play and get started in under 3 minutes. No configuration. No setup. Just add your semester and go.</p>
+
+        <!-- Store buttons -->
+        <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:40px;">
+          <a href="#" class="store-badge" style="justify-content:flex-start;max-width:220px;font-size:0.9rem;padding:14px 20px;">
+            <span class="store-icon"><svg style="width:26px;height:26px" viewBox="0 0 24 24" fill="currentColor"><path d="M16.36 12.78c-.02-2.05 1.67-3.03 1.75-3.08-.95-1.4-2.44-1.59-2.97-1.61-1.26-.13-2.47.74-3.11.74-.64 0-1.63-.72-2.68-.7-1.38.02-2.65.8-3.36 2.03-1.43 2.49-.37 6.17 1.03 8.19.68.99 1.49 2.1 2.55 2.06 1.02-.04 1.41-.66 2.65-.66 1.23 0 1.58.66 2.66.64 1.1-.02 1.79-1 2.46-1.99.78-1.14 1.1-2.25 1.12-2.31-.02-.01-2.14-.82-2.16-3.26zM14.3 6.84c.56-.68.94-1.62.84-2.56-.81.03-1.79.54-2.37 1.22-.52.6-.97 1.56-.85 2.48.9.07 1.82-.46 2.38-1.14z"/></svg></span>
+            <div>
+              <small style="display:block;opacity:0.6;font-size:0.72rem;">Download on the</small>
+              <strong>App Store</strong>
+            </div>
+          </a>
+          <a href="#" class="store-badge" style="justify-content:flex-start;max-width:220px;font-size:0.9rem;padding:14px 20px;">
+            <span class="store-icon"><svg style="width:26px;height:26px" viewBox="0 0 24 24" fill="currentColor"><path d="M3 2.5v19c0 .4.4.6.7.4l11-9.5c.3-.2.3-.6 0-.8l-11-9.5c-.3-.2-.7 0-.7.4z"/></svg></span>
+            <div>
+              <small style="display:block;opacity:0.6;font-size:0.72rem;">Get it on</small>
+              <strong>Google Play</strong>
+            </div>
+          </a>
+        </div>
+
+        <!-- Contact details -->
+        <div class="contact-item">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></div>
+          <div>
+            <h4>Email us</h4>
+            <p>hello@studysync.app</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg></div>
+          <div>
+            <h4>Website</h4>
+            <p>studysync.app</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-5h6v5"/></svg></div>
+          <div>
+            <h4>School partnerships</h4>
+            <p>Interested in getting StudySync recommended at your school? Reach out and we'll set it up.</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+          <div>
+            <h4>Social media</h4>
+            <p>@studysyncapp on TikTok and Instagram — follow for study tips and app updates.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Sign-up form -->
+      <div class="contact-form-card">
+        <div class="form-title">Sign up for early access</div>
+        <p style="font-size:0.88rem;margin-bottom:24px;">Get notified when StudySync launches and receive a <strong>free 4-Week Study Planner PDF</strong> — the same one our sales funnel uses as a lead magnet.</p>
+
+        <form id="signupForm" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First name</label>
+              <input type="text" id="firstName" name="firstName" placeholder="Emiliano" required />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last name</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Canto" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@school.edu" required />
+          </div>
+
+          <div class="form-group">
+            <label for="studentType">I am a...</label>
+            <select id="studentType" name="studentType" required>
+              <option value="" disabled selected>Select your level</option>
+              <option value="highschool">High school student</option>
+              <option value="university">University / College student</option>
+              <option value="grad">Graduate student</option>
+              <option value="working">Working student</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="device">Preferred device</label>
+            <select id="device" name="device">
+              <option value="" disabled selected>iOS or Android?</option>
+              <option value="ios">iPhone (iOS)</option>
+              <option value="android">Android</option>
+              <option value="both">Both</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Anything else? (optional)</label>
+            <textarea id="message" name="message" placeholder="What apps are you currently using to study? What frustrates you most about them?"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary form-btn">
+            Get Free Access + PDF Planner →
+          </button>
+        </form>
+
+        <div class="form-success" id="formSuccess">
+          <div style="margin-bottom:12px;"><svg style="width:56px;height:56px;color:#10B981" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg></div>
+          <div style="font-size:1.1rem;margin-bottom:8px;">You're on the list!</div>
+          <p style="color:var(--muted);font-size:0.88rem;">Check your inbox — your free Study Planner PDF is on its way. We'll reach out when StudySync launches.</p>
+        </div>
+
+        <p style="font-size:0.75rem;color:var(--muted);text-align:center;margin-top:14px;">
+          No spam. No credit card. Unsubscribe anytime.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DOWNLOAD SECTION -->
+<section class="section download-section">
+  <div class="container">
+    <div class="download-card">
+      <span class="section-label" style="background:rgba(255,255,255,0.2);color:white;">Free Forever</span>
+      <h2>Start free. No credit card. No time limit.</h2>
+      <p>The free tier isn't a trial — it's a complete tool. Upgrade to Pro only when you hit its limits (you'll know when).</p>
+      <div class="download-btns">
+        <a href="#" class="store-badge" style="padding:16px 24px;font-size:0.95rem;border-radius:14px;">
+          <span class="store-icon"><svg style="width:28px;height:28px" viewBox="0 0 24 24" fill="currentColor"><path d="M16.36 12.78c-.02-2.05 1.67-3.03 1.75-3.08-.95-1.4-2.44-1.59-2.97-1.61-1.26-.13-2.47.74-3.11.74-.64 0-1.63-.72-2.68-.7-1.38.02-2.65.8-3.36 2.03-1.43 2.49-.37 6.17 1.03 8.19.68.99 1.49 2.1 2.55 2.06 1.02-.04 1.41-.66 2.65-.66 1.23 0 1.58.66 2.66.64 1.1-.02 1.79-1 2.46-1.99.78-1.14 1.1-2.25 1.12-2.31-.02-.01-2.14-.82-2.16-3.26zM14.3 6.84c.56-.68.94-1.62.84-2.56-.81.03-1.79.54-2.37 1.22-.52.6-.97 1.56-.85 2.48.9.07 1.82-.46 2.38-1.14z"/></svg></span>
+          <div>
+            <small style="display:block;opacity:0.6;font-size:0.72rem;">Download on the</small>
+            <strong>App Store</strong>
+          </div>
+        </a>
+        <a href="#" class="store-badge" style="padding:16px 24px;font-size:0.95rem;border-radius:14px;">
+          <span class="store-icon"><svg style="width:28px;height:28px" viewBox="0 0 24 24" fill="currentColor"><path d="M3 2.5v19c0 .4.4.6.7.4l11-9.5c.3-.2.3-.6 0-.8l-11-9.5c-.3-.2-.7 0-.7.4z"/></svg></span>
+          <div>
+            <small style="display:block;opacity:0.6;font-size:0.72rem;">Get it on</small>
+            <strong>Google Play</strong>
+          </div>
+        </a>
+      </div>
+      <p style="color:rgba(255,255,255,0.6);font-size:0.82rem;margin-top:20px;">
+        Pro is $4.99/month or $39.99/year (saves 33%). Less than Spotify. Cancellable anytime.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="container">
+    <div class="section-center">
+      <span class="section-label">FAQ</span>
+      <h2>Common questions</h2>
+    </div>
+    <div style="max-width:700px;margin:0 auto;" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Is the free version actually free? <span class="faq-arrow">↓</span>
+        </button>
+        <div class="faq-a">
+          Yes — completely free, forever. No credit card required, no time limit. The free tier includes the study scheduler, goal tracker, task manager, and up to 3 flashcard decks. Most students find that's enough for day-to-day use.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What does Pro add? <span class="faq-arrow">↓</span>
+        </button>
+        <div class="faq-a">
+          Pro adds unlimited flashcard decks, AI study recommendations, group study mode (up to 5 classmates), and a full analytics dashboard. It also includes monthly Pro content drops — new flashcard packs and study guides. Most students upgrade during exam season when the 3-deck limit becomes a bottleneck.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Can I cancel Pro anytime? <span class="faq-arrow">↓</span>
+        </button>
+        <div class="faq-a">
+          Yes. Cancel anytime from your account settings or directly from the App Store / Google Play. You keep Pro access until the end of your billing period, then drop back to the free tier — no data lost.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Does it work for any subject or grade level? <span class="faq-arrow">↓</span>
+        </button>
+        <div class="faq-a">
+          Yes. StudySync works for high school, university, and graduate students across any subject. The scheduler adapts to any academic calendar — semester, trimester, or quarter systems.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Is my school or university interested in a partnership? <span class="faq-arrow">↓</span>
+        </button>
+        <div class="faq-a">
+          Reach out at hello@studysync.app. We offer school ambassador programs where student reps get free Pro access for referring classmates. We're also open to institutional partnerships with schools and universities.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><div class="logo-mark">S</div>StudySync</a>
+        <p>The only academic planner built for students from scratch — not adapted from a generic productivity tool.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="product.html">Features</a></li>
+          <li><a href="product.html#pricing">Pricing</a></li>
+          <li><a href="product.html#compare">Compare</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="about.html#mission">Our Mission</a></li>
+          <li><a href="about.html#target">Who We Serve</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get the App</h4>
+        <ul>
+          <li><a href="contact.html">App Store</a></li>
+          <li><a href="contact.html">Google Play</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 StudySync. IB Business Management Capstone — <span>Emiliano Canto Pech</span></span>
+      <span style="opacity:0.5;font-size:0.78rem">Built for students, by students.</span>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .faq-item {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 12px;
+    overflow: hidden;
+  }
+  .faq-q {
+    width: 100%; background: none; border: none; cursor: pointer;
+    padding: 20px 24px; text-align: left; font-size: 0.95rem;
+    font-weight: 600; color: var(--dark); font-family: inherit;
+    display: flex; justify-content: space-between; align-items: center;
+    transition: background 0.2s;
+  }
+  .faq-q:hover { background: var(--light); }
+  .faq-arrow { font-size: 1.1rem; transition: transform 0.25s; color: var(--primary); }
+  .faq-q.open .faq-arrow { transform: rotate(180deg); }
+  .faq-a {
+    display: none; padding: 0 24px 20px;
+    font-size: 0.9rem; color: var(--muted); line-height: 1.7;
+  }
+  .faq-a.show { display: block; }
+</style>
+
+<script>
+  function toggleNav() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    const form = document.getElementById('signupForm');
+    const success = document.getElementById('formSuccess');
+    form.style.display = 'none';
+    success.style.display = 'block';
+  }
+
+  function toggleFaq(btn) {
+    const answer = btn.nextElementSibling;
+    const isOpen = btn.classList.contains('open');
+    // Close all
+    document.querySelectorAll('.faq-q').forEach(b => b.classList.remove('open'));
+    document.querySelectorAll('.faq-a').forEach(a => a.classList.remove('show'));
+    // Open this one if it was closed
+    if (!isOpen) {
+      btn.classList.add('open');
+      answer.classList.add('show');
+    }
+  }
+</script>
+</body>
+</html>

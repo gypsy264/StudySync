@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudySync – The All-in-One Academic App for Students</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-mark">S</div>
+      StudySync
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="product.html">Product</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="btn btn-primary nav-cta">Get Started Free</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleNav()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge"><span class="badge-dot"></span> Free to download — no credit card needed</div>
+        <h1>Stop juggling <em>4 apps.</em><br>Start studying smarter.</h1>
+        <p>StudySync brings your schedule, goals, tasks, and flashcards into one app built exclusively for students. Not adapted. Built from scratch.</p>
+        <div class="hero-actions">
+          <a href="contact.html" class="btn btn-primary">Download Free</a>
+          <a href="product.html" class="btn btn-outline">See All Features</a>
+        </div>
+        <div class="hero-store-badges">
+          <a href="contact.html" class="store-badge">
+            <span class="store-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.36 12.78c-.02-2.05 1.67-3.03 1.75-3.08-.95-1.4-2.44-1.59-2.97-1.61-1.26-.13-2.47.74-3.11.74-.64 0-1.63-.72-2.68-.7-1.38.02-2.65.8-3.36 2.03-1.43 2.49-.37 6.17 1.03 8.19.68.99 1.49 2.1 2.55 2.06 1.02-.04 1.41-.66 2.65-.66 1.23 0 1.58.66 2.66.64 1.1-.02 1.79-1 2.46-1.99.78-1.14 1.1-2.25 1.12-2.31-.02-.01-2.14-.82-2.16-3.26zM14.3 6.84c.56-.68.94-1.62.84-2.56-.81.03-1.79.54-2.37 1.22-.52.6-.97 1.56-.85 2.48.9.07 1.82-.46 2.38-1.14z"/></svg></span>
+            <div><small>Available on the</small>App Store</div>
+          </a>
+          <a href="contact.html" class="store-badge">
+            <span class="store-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 2.5v19c0 .4.4.6.7.4l11-9.5c.3-.2.3-.6 0-.8l-11-9.5c-.3-.2-.7 0-.7.4z"/></svg></span>
+            <div><small>Get it on</small>Google Play</div>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <!-- Phone Mockup -->
+        <div class="phone-mockup">
+          <div class="phone-screen">
+            <div class="phone-status">
+              <div class="phone-status-row"><span>9:41</span><span>5G</span></div>
+              <div class="phone-greeting">Good morning, Emiliano</div>
+            </div>
+            <div class="phone-body">
+              <div class="phone-stat-row">
+                <div class="phone-stat">
+                  <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+                  <div class="stat-val">7</div>
+                  <div class="stat-lbl">Tasks today</div>
+                </div>
+                <div class="phone-stat">
+                  <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
+                  <div class="stat-val">3</div>
+                  <div class="stat-lbl">Goals active</div>
+                </div>
+              </div>
+              <div class="phone-stat-row">
+                <div class="phone-stat">
+                  <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s4 4 4 9a4 4 0 0 1-8 0c0-2 1-3 1-3s-3 2-3 6a6 6 0 0 0 12 0c0-6-6-12-6-12z"/></svg></div>
+                  <div class="stat-val">12</div>
+                  <div class="stat-lbl">Day streak</div>
+                </div>
+                <div class="phone-stat">
+                  <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+                  <div class="stat-val">5d</div>
+                  <div class="stat-lbl">Until finals</div>
+                </div>
+              </div>
+              <div class="phone-card">
+                <div class="phone-card-title">TODAY'S TASKS</div>
+                <div class="phone-task"><span class="task-check done"></span> Review Biology notes</div>
+                <div class="phone-task"><span class="task-check done"></span> Math flashcards – 20 cards</div>
+                <div class="phone-task"><span class="task-check pending"></span> Essay outline – History</div>
+                <div class="phone-task"><span class="task-check pending"></span> Physics problem set</div>
+                <div class="phone-progress"><div class="phone-progress-bar" style="width:50%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="float-badge float-badge-1">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></span> AI study tips
+        </div>
+        <div class="float-badge float-badge-2">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span> Goal: 92% this semester
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-strip">
+  <div class="container">
+    <div class="stats-grid">
+      <div>
+        <div class="stat-num">50K+</div>
+        <div class="stat-lbl">Target users – Year 1</div>
+      </div>
+      <div>
+        <div class="stat-num">4-in-1</div>
+        <div class="stat-lbl">Apps replaced</div>
+      </div>
+      <div>
+        <div class="stat-num">$4.99</div>
+        <div class="stat-lbl">Pro per month</div>
+      </div>
+      <div>
+        <div class="stat-num">4.5★</div>
+        <div class="stat-lbl">Target App Store rating</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" style="background: var(--light);">
+  <div class="container">
+    <div class="section-center">
+      <span class="section-label">Features</span>
+      <h2>Everything a student needs. Nothing extra.</h2>
+      <p>Every feature was designed around the academic calendar — not a generic workspace that students happen to use.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon bg-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+        <h3>Study Scheduler</h3>
+        <p>Semester view, exam countdowns, and deadline reminders that sync with your calendar. Google Calendar has none of this.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
+        <h3>Goal Tracker</h3>
+        <p>Set grade goals, track your progress with visual progress bars, and get notified when you're falling behind.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <h3>Task Manager</h3>
+        <p>Priority tagging, subject grouping, and a daily dashboard so you always know what's due next — no setup required.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M6 7V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2"/></svg></div>
+        <h3>Flashcard System</h3>
+        <p>Spaced repetition algorithm that shows you cards right before you'd forget them. Smarter than Anki, built into the same app.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></div>
+        <h3>AI Study Recommendations</h3>
+        <p><strong>Pro only.</strong> StudySync analyzes your schedule and performance to suggest what to study and when.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Group Study Mode</h3>
+        <p><strong>Pro only.</strong> Share flashcard decks and study goals with classmates. Built-in accountability without the group chat chaos.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-yellow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="11" width="3" height="6"/><rect x="12" y="7" width="3" height="10"/><rect x="17" y="13" width="3" height="4"/></svg></div>
+        <h3>Performance Analytics</h3>
+        <p><strong>Pro only.</strong> See which subjects take the most time, how your streak affects grades, and where to focus next.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s4 4 4 9a4 4 0 0 1-8 0c0-2 1-3 1-3s-3 2-3 6a6 6 0 0 0 12 0c0-6-6-12-6-12z"/></svg></div>
+        <h3>Study Streaks</h3>
+        <p>Daily streaks keep you consistent. Miss one and feel it. The same mechanism Duolingo uses — because it works.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM / SOLUTION -->
+<section class="section">
+  <div class="container">
+    <div class="mission-grid">
+      <div class="mission-text">
+        <span class="section-label">Why StudySync</span>
+        <h2>Students use 3–4 apps to do what StudySync does in one.</h2>
+        <p>Google Calendar for schedule. Anki for flashcards. Todoist for tasks. Notion for notes — but only if they have hours to set it up. That fragmentation wastes time and creates cognitive overhead.</p>
+        <p style="margin-top:14px">StudySync removes it. One app, out of the box, built around how students actually study — not how a product manager imagines they do.</p>
+        <a href="product.html" class="btn btn-primary" style="margin-top:28px">See Full Comparison →</a>
+      </div>
+      <div>
+        <ul class="value-list">
+          <li>
+            <span class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#EF4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15 9l-6 6M9 9l6 6"/></svg></span>
+            <div class="value-text">
+              <h4>Before StudySync</h4>
+              <p>4 apps, 4 logins, 4 notification systems, and zero integration between them.</p>
+            </div>
+          </li>
+          <li>
+            <span class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></span>
+            <div class="value-text">
+              <h4>After StudySync</h4>
+              <p>One app that knows your exam dates, your flashcard gaps, and your next deadline — all in one place.</p>
+            </div>
+          </li>
+          <li>
+            <span class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13c-1.5 1.5-2 5-2 5s3.5-.5 5-2"/><path d="M9 15l-3-3a13 13 0 0 1 9-9c2 0 3 1 3 3a13 13 0 0 1-9 9z"/><circle cx="14" cy="10" r="1.5"/></svg></span>
+            <div class="value-text">
+              <h4>Works in 3 minutes</h4>
+              <p>No templates, no configuration. Set up your semester in minutes and start studying immediately.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" style="background: var(--light);">
+  <div class="container">
+    <div class="section-center">
+      <span class="section-label">Student Reviews</span>
+      <h2>What students are saying</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"I was using Notion, Google Calendar, and Anki at the same time. StudySync replaced all three and I actually use it every single day."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar" style="background:#6C63FF">S</div>
+          <div>
+            <div class="reviewer-name">Sofia R.</div>
+            <div class="reviewer-role">University sophomore, Mexico City</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"The streak feature is unfairly effective. I haven't missed a study session in 3 weeks because I don't want to lose my streak."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar" style="background:#4ECDC4">J</div>
+          <div>
+            <div class="reviewer-name">James T.</div>
+            <div class="reviewer-role">High school junior, Toronto</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"The AI suggestions in Pro are actually useful. It noticed I always cram Chemistry the night before and now it schedules me to review it earlier."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar" style="background:#F59E0B">A</div>
+          <div>
+            <div class="reviewer-name">Aisha M.</div>
+            <div class="reviewer-role">IB student, Dubai</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>Free to start. Pro when you're ready.</h2>
+    <p>Download StudySync free and see why students stop switching apps. Upgrade to Pro for $4.99/month when the free tier isn't enough.</p>
+    <div class="btn-actions">
+      <a href="contact.html" class="btn btn-white">Download Free</a>
+      <a href="product.html" class="btn btn-outline" style="border-color:white;color:white">View Pricing →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="logo-mark">S</div>
+          StudySync
+        </a>
+        <p>The only academic planner built for students from scratch — not adapted from a generic productivity tool.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="product.html">Features</a></li>
+          <li><a href="product.html#pricing">Pricing</a></li>
+          <li><a href="product.html#compare">Compare</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="about.html#mission">Our Mission</a></li>
+          <li><a href="about.html#target">Who We Serve</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get the App</h4>
+        <ul>
+          <li><a href="contact.html">App Store</a></li>
+          <li><a href="contact.html">Google Play</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 StudySync. IB Business Management Capstone — <span>Emiliano Canto Pech</span></span>
+      <span style="opacity:0.5;font-size:0.78rem">Built for students, by students.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggleNav() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+</script>
+</body>
+</html>

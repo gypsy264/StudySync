@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About – StudySync</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-mark">S</div>
+      StudySync
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="product.html">Product</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html" class="btn btn-primary nav-cta">Get Started Free</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- ABOUT HERO -->
+<section class="about-hero">
+  <div class="container">
+    <span class="section-label">Our Story</span>
+    <h1 style="color:white;margin-bottom:20px;">Built by a student.<br>Built for students.</h1>
+    <p style="font-size:1.1rem;max-width:560px;">
+      StudySync started with a simple observation: students already use 3–4 apps to manage their academic life. None of them were designed with a student in mind. We decided to fix that.
+    </p>
+  </div>
+</section>
+
+<!-- MISSION -->
+<section class="section" id="mission">
+  <div class="container">
+    <div class="mission-grid">
+      <div class="mission-text">
+        <span class="section-label">Our Mission</span>
+        <h2>Remove the friction between students and their goals.</h2>
+        <p>Most productivity apps are built for professionals and then marketed to students. The result is tools that require hours of setup, have no concept of an exam calendar, and need to be stitched together with 3 other apps to actually work.</p>
+        <p>StudySync starts from a different question: <strong>what does a student actually need?</strong> Not what does a general user need. That question drives every feature decision — from the semester view to the spaced repetition algorithm to the $4.99 price point.</p>
+        <p>The mission is simple: give every student, regardless of budget, a tool that makes academic success easier and more organized.</p>
+      </div>
+      <div>
+        <ul class="value-list">
+          <li>
+            <span class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1 3 3 6 3s6-2 6-3v-5"/></svg></span>
+            <div class="value-text">
+              <h4>Student-first design</h4>
+              <p>Every feature starts with "what does a student need?" — not "what do users in general need?" That's not marketing. It's how the product is built.</p>
+            </div>
+          </li>
+          <li>
+            <span class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span>
+            <div class="value-text">
+              <h4>Works immediately</h4>
+              <p>Zero setup. No templates to configure, no system to design. Open the app, add your semester, and start using it in under 3 minutes.</p>
+            </div>
+          </li>
+          <li>
+            <span class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+            <div class="value-text">
+              <h4>Accessible pricing</h4>
+              <p>Free forever means free forever — not a 14-day trial. The Pro tier costs less than a coffee per week and less than Spotify.</p>
+            </div>
+          </li>
+          <li>
+            <span class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+            <div class="value-text">
+              <h4>No-risk trial</h4>
+              <p>Students won't pay before they trust a product. So we don't ask them to. The free tier proves value before a single dollar changes hands.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE PROBLEM WE SOLVE -->
+<section class="section" style="background:var(--light);">
+  <div class="container">
+    <div class="section-center">
+      <span class="section-label">The Problem</span>
+      <h2>Why did we build this?</h2>
+      <p>The gap in the market is real, and no existing app has closed it.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;max-width:900px;margin:0 auto;">
+      <div class="feature-card" style="text-align:center;">
+        <div class="feature-icon bg-red" style="margin:0 auto 16px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg></div>
+        <h3>The Fragmentation Problem</h3>
+        <p>Students average 3–4 different apps for academic management. That's 3–4 logins, 3–4 notification systems, and zero data sharing between them.</p>
+      </div>
+      <div class="feature-card" style="text-align:center;">
+        <div class="feature-icon bg-orange" style="margin:0 auto 16px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>
+        <h3>The Setup Problem</h3>
+        <p>Notion can do anything — but most students never finish setting it up. Tools that require configuration before delivering value get abandoned in the first week.</p>
+      </div>
+      <div class="feature-card" style="text-align:center;">
+        <div class="feature-icon bg-purple" style="margin:0 auto 16px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg></div>
+        <h3>The Academic Calendar Problem</h3>
+        <p>Google Calendar has no flashcards. Anki has no scheduler. No generic tool understands semester views, exam countdowns, or spaced repetition — because they weren't built for that.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TARGET MARKET -->
+<section class="section" id="target">
+  <div class="container">
+    <div class="section-center">
+      <span class="section-label">Who We Serve</span>
+      <h2>Built for the student who is always juggling something.</h2>
+      <p>StudySync's primary user is 15–22, digitally native, time-pressured, and price-sensitive. Here's who they are and why they choose StudySync.</p>
+    </div>
+
+    <div class="target-grid">
+      <div class="target-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1 3 3 6 3s6-2 6-3v-5"/></svg></div>
+        <h3>High School Students</h3>
+        <p>Ages 15–18. Managing multiple subjects, extracurriculars, and standardized test prep — often with no system at all.</p>
+        <div class="pill-wrap" style="justify-content:center;margin-top:12px;">
+          <span class="pill">IB / AP students</span>
+          <span class="pill">Test prep</span>
+          <span class="pill">Exam season</span>
+        </div>
+      </div>
+      <div class="target-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+        <h3>University Students</h3>
+        <p>Ages 18–22. Juggling part-time jobs, social life, multiple deadlines, and often studying away from home for the first time.</p>
+        <div class="pill-wrap" style="justify-content:center;margin-top:12px;">
+          <span class="pill">Undergrad</span>
+          <span class="pill">Semester planning</span>
+          <span class="pill">GPA goals</span>
+        </div>
+      </div>
+      <div class="target-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+        <h3>Working Students</h3>
+        <p>Ages 22–26. Graduate students or those studying alongside work. Time is scarce — every study session needs to count.</p>
+        <div class="pill-wrap" style="justify-content:center;margin-top:12px;">
+          <span class="pill">Grad school</span>
+          <span class="pill">Part-time study</span>
+          <span class="pill">Efficiency</span>
+        </div>
+      </div>
+      <div class="target-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg></div>
+        <h3>Global Reach</h3>
+        <p>Urban and suburban students worldwide. Starting in English-speaking markets, then expanding into LATAM and beyond.</p>
+        <div class="pill-wrap" style="justify-content:center;margin-top:12px;">
+          <span class="pill">North America</span>
+          <span class="pill">LATAM</span>
+          <span class="pill">Global</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Psychographics -->
+    <div style="max-width:680px;margin:48px auto 0;background:var(--light);border-radius:var(--radius);padding:36px;">
+      <h3 style="color:var(--dark);margin-bottom:8px;text-align:center;">What they have in common</h3>
+      <p style="text-align:center;margin-bottom:24px;">Every StudySync user shares these traits — they shape every product decision we make.</p>
+      <div class="pill-wrap" style="justify-content:center;">
+        <span class="pill">Goal-oriented</span>
+        <span class="pill">Digitally native</span>
+        <span class="pill">Time-pressured</span>
+        <span class="pill">Price-sensitive</span>
+        <span class="pill">Peer-influenced</span>
+        <span class="pill">Smartphone-first</span>
+        <span class="pill">Discovers apps on TikTok</span>
+        <span class="pill">Needs instant value</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUSINESS OBJECTIVES -->
+<section class="section">
+  <div class="container">
+    <div class="section-center">
+      <span class="section-label">Year 1 Goals</span>
+      <h2>Where we're headed</h2>
+      <p>Specific, measurable targets that connect directly to the business model and user behavior.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;max-width:900px;margin:0 auto;">
+      <div class="feature-card">
+        <div class="feature-icon bg-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>50,000 active users</h3>
+        <p>Through organic growth in school communities and TikTok/Instagram — without paid advertising.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+        <h3>15% Free → Pro conversion</h3>
+        <p>Students hit the free tier's limits during exam season and upgrade. The product earns the conversion.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-yellow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .9-5 4.8 1.3 7L12 18l-6.6 3.2L6.7 14l-5-4.8 7-.9z"/></svg></div>
+        <h3>4.5+ App Store rating</h3>
+        <p>A high rating generates organic downloads from App Store search without spending on ads.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-5h6v5"/></svg></div>
+        <h3>5+ school partnerships</h3>
+        <p>Getting recommended by schools and universities as an academic tool builds credibility fast.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>StudySync is built for you.</h2>
+    <p>Whether you're in your first year of high school or finishing your degree — if you're a student, this app was designed with your life in mind.</p>
+    <div class="btn-actions">
+      <a href="contact.html" class="btn btn-white">Download Free</a>
+      <a href="product.html" class="btn btn-outline" style="border-color:white;color:white">See Features →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><div class="logo-mark">S</div>StudySync</a>
+        <p>The only academic planner built for students from scratch — not adapted from a generic productivity tool.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="product.html">Features</a></li>
+          <li><a href="product.html#pricing">Pricing</a></li>
+          <li><a href="product.html#compare">Compare</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="about.html#mission">Our Mission</a></li>
+          <li><a href="about.html#target">Who We Serve</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get the App</h4>
+        <ul>
+          <li><a href="contact.html">App Store</a></li>
+          <li><a href="contact.html">Google Play</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 StudySync. IB Business Management Capstone — <span>Emiliano Canto Pech</span></span>
+      <span style="opacity:0.5;font-size:0.78rem">Built for students, by students.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggleNav() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+</script>
+</body>
+</html>

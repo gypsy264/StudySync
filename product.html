@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product & Pricing – StudySync</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-mark">S</div>
+      StudySync
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="product.html" class="active">Product</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="btn btn-primary nav-cta">Get Started Free</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <span class="section-label">Product & Pricing</span>
+    <h1>Everything you need to study better.</h1>
+    <p>Four tools students already use separately — in one app that works out of the box. Free forever. Pro when you're ready.</p>
+  </div>
+</section>
+
+<!-- DETAILED FEATURES -->
+<section class="section">
+  <div class="container">
+    <div class="section-center">
+      <span class="section-label">Free Features</span>
+      <h2>Powerful before you spend a cent</h2>
+      <p>The free tier isn't a demo — it's a complete tool for most students. No credit card. No time limit.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon bg-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+        <h3>Study Scheduler</h3>
+        <p>Calendar sync with Google and Apple Calendar. Semester view shows your full term at a glance. Deadline reminders so nothing slips through.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
+        <h3>Goal Tracker</h3>
+        <p>Set grade goals per subject. Visual progress bars update in real time as you complete tasks. Get nudges when you're falling behind.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <h3>Task Manager</h3>
+        <p>Add tasks with priority tags (urgent / important / later). Grouped by subject. Daily view shows what's due today without scrolling through everything.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M6 7V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2"/></svg></div>
+        <h3>Flashcard Decks (up to 3)</h3>
+        <p>Create up to 3 decks with the spaced repetition algorithm. Cards resurface right before you'd forget them — more efficient than re-reading notes.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-yellow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s4 4 4 9a4 4 0 0 1-8 0c0-2 1-3 1-3s-3 2-3 6a6 6 0 0 0 12 0c0-6-6-12-6-12z"/></svg></div>
+        <h3>Daily Study Streaks</h3>
+        <p>Open the app and log a session to keep your streak alive. Lose it and you feel it. This one feature has the biggest impact on consistency.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon bg-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></div>
+        <h3>Progress Badges</h3>
+        <p>Earn badges when you hit milestones — first flashcard deck finished, 7-day streak, goal reached. Small rewards that add up.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRO FEATURES -->
+<section class="section" style="background:var(--light);">
+  <div class="container">
+    <div class="section-center">
+      <span class="section-label">Pro Features</span>
+      <h2>For students who want more</h2>
+      <p>Pro adds the tools that help you go from "organized" to "ahead of the curve." $4.99/month — less than a coffee per week.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card" style="border-color:var(--primary);">
+        <div class="feature-icon bg-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></div>
+        <h3>AI Study Recommendations</h3>
+        <p>StudySync analyzes your schedule, your flashcard performance, and your past sessions to tell you exactly what to study and for how long. Not generic advice — tailored to you.</p>
+      </div>
+      <div class="feature-card" style="border-color:var(--primary);">
+        <div class="feature-icon bg-pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a4 4 0 0 0 0 8c2 0 3-2 6-4s4-4 6-4a4 4 0 0 1 0 8c-2 0-3-2-6-4S8 8 6 8z"/></svg></div>
+        <h3>Unlimited Flashcard Decks</h3>
+        <p>No cap. Create a deck for every subject, every chapter, every exam. The spaced repetition engine handles the scheduling across all of them.</p>
+      </div>
+      <div class="feature-card" style="border-color:var(--primary);">
+        <div class="feature-icon bg-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Group Study Mode</h3>
+        <p>Share decks and goals with up to 5 classmates. See who studied what. Built-in accountability without group chat chaos.</p>
+      </div>
+      <div class="feature-card" style="border-color:var(--primary);">
+        <div class="feature-icon bg-yellow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="11" width="3" height="6"/><rect x="12" y="7" width="3" height="10"/><rect x="17" y="13" width="3" height="4"/></svg></div>
+        <h3>Analytics Dashboard</h3>
+        <p>See time spent per subject, flashcard accuracy over time, and how your streak correlates with your goal progress. Know where your time goes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="section-center">
+      <span class="section-label">Pricing</span>
+      <h2>Less than Spotify. More useful for school.</h2>
+      <p>$4.99/month is below what students already pay for entertainment — and it has a direct impact on your grades.</p>
+    </div>
+    <div class="pricing-grid">
+
+      <!-- FREE -->
+      <div class="price-card">
+        <div class="price-tier">Free</div>
+        <div class="price-amount"><sup>$</sup>0</div>
+        <div class="price-period">forever</div>
+        <div class="price-note">No credit card needed</div>
+        <hr class="price-divider" />
+        <ul class="price-features">
+          <li><span class="check">✓</span> Study scheduler + calendar sync</li>
+          <li><span class="check">✓</span> Goal tracker with progress bars</li>
+          <li><span class="check">✓</span> Task manager with priority tags</li>
+          <li><span class="check">✓</span> Up to 3 flashcard decks</li>
+          <li><span class="check">✓</span> Daily study streaks</li>
+          <li><span class="check">✓</span> Progress badges</li>
+          <li><span class="cross">✗</span> AI study recommendations</li>
+          <li><span class="cross">✗</span> Group study mode</li>
+          <li><span class="cross">✗</span> Analytics dashboard</li>
+          <li><span class="cross">✗</span> Unlimited flashcard decks</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline price-cta">Download Free</a>
+      </div>
+
+      <!-- PRO MONTHLY -->
+      <div class="price-card featured">
+        <div class="price-badge">Most Popular</div>
+        <div class="price-tier">Pro Monthly</div>
+        <div class="price-amount"><sup>$</sup>4.99</div>
+        <div class="price-period">per month</div>
+        <div class="price-note">Cancel anytime</div>
+        <hr class="price-divider" />
+        <ul class="price-features">
+          <li><span class="check">✓</span> Everything in Free</li>
+          <li><span class="check">✓</span> <strong>Unlimited</strong> flashcard decks</li>
+          <li><span class="check">✓</span> AI study recommendations</li>
+          <li><span class="check">✓</span> Group study mode (up to 5)</li>
+          <li><span class="check">✓</span> Analytics dashboard</li>
+          <li><span class="check">✓</span> Monthly Pro content drops</li>
+          <li><span class="check">✓</span> Priority support</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary price-cta">Start Pro – $4.99/mo</a>
+      </div>
+
+      <!-- PRO ANNUAL -->
+      <div class="price-card">
+        <div class="price-tier">Pro Annual</div>
+        <div class="price-amount"><sup>$</sup>39.99</div>
+        <div class="price-period">per year</div>
+        <div class="price-note">Save 33% vs monthly</div>
+        <hr class="price-divider" />
+        <ul class="price-features">
+          <li><span class="check">✓</span> Everything in Pro Monthly</li>
+          <li><span class="check">✓</span> Best value — $3.33/month</li>
+          <li><span class="check">✓</span> Perfect for a full school year</li>
+          <li><span class="check">✓</span> Lock in your price</li>
+          <li><span class="check">✓</span> 7-day free trial included</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline price-cta">Get Annual Plan</a>
+      </div>
+
+    </div>
+
+    <!-- Context -->
+    <p style="text-align:center;margin-top:32px;font-size:0.85rem;">
+      Compare: Spotify is $10.99/mo · Netflix is $15.99/mo · StudySync Pro is $4.99/mo and actually affects your grades.
+    </p>
+  </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section class="section" style="background:var(--light);" id="compare">
+  <div class="container">
+    <div class="section-center">
+      <span class="section-label">Comparison</span>
+      <h2>Why students switch to StudySync</h2>
+      <p>Every competitor does one thing well. StudySync does all of them — in one place, built for the academic calendar.</p>
+    </div>
+    <div class="compare-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th class="hl">StudySync</th>
+            <th>Notion</th>
+            <th>Google Calendar</th>
+            <th>Anki</th>
+            <th>Todoist</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Study scheduler</td>
+            <td class="hl yes">✓</td>
+            <td class="partial">Setup required</td>
+            <td class="yes">✓</td>
+            <td class="no">✗</td>
+            <td class="no">✗</td>
+          </tr>
+          <tr>
+            <td>Semester / exam view</td>
+            <td class="hl yes">✓</td>
+            <td class="partial">Manual only</td>
+            <td class="no">✗</td>
+            <td class="no">✗</td>
+            <td class="no">✗</td>
+          </tr>
+          <tr>
+            <td>Task manager</td>
+            <td class="hl yes">✓</td>
+            <td class="yes">✓</td>
+            <td class="no">✗</td>
+            <td class="no">✗</td>
+            <td class="yes">✓</td>
+          </tr>
+          <tr>
+            <td>Goal tracker</td>
+            <td class="hl yes">✓</td>
+            <td class="partial">Manual only</td>
+            <td class="no">✗</td>
+            <td class="no">✗</td>
+            <td class="no">✗</td>
+          </tr>
+          <tr>
+            <td>Flashcards + spaced repetition</td>
+            <td class="hl yes">✓</td>
+            <td class="no">✗</td>
+            <td class="no">✗</td>
+            <td class="yes">✓</td>
+            <td class="no">✗</td>
+          </tr>
+          <tr>
+            <td>Works out of the box</td>
+            <td class="hl yes">✓</td>
+            <td class="no">✗ (hours to set up)</td>
+            <td class="yes">✓</td>
+            <td class="partial">Partial</td>
+            <td class="yes">✓</td>
+          </tr>
+          <tr>
+            <td>AI study recommendations</td>
+            <td class="hl yes">✓ Pro</td>
+            <td class="no">✗</td>
+            <td class="no">✗</td>
+            <td class="no">✗</td>
+            <td class="no">✗</td>
+          </tr>
+          <tr>
+            <td>Free tier available</td>
+            <td class="hl yes">✓</td>
+            <td class="yes">✓</td>
+            <td class="yes">✓</td>
+            <td class="yes">✓</td>
+            <td class="partial">Limited</td>
+          </tr>
+          <tr>
+            <td>Mobile-first design</td>
+            <td class="hl yes">✓</td>
+            <td class="partial">Partial</td>
+            <td class="yes">✓</td>
+            <td class="partial">Outdated UI</td>
+            <td class="yes">✓</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- SALES FUNNEL -->
+<section class="section">
+  <div class="container">
+    <div class="section-center">
+      <span class="section-label">How It Works</span>
+      <h2>From discovery to daily habit</h2>
+      <p>StudySync is designed to reach students where they already are and make itself indispensable fast.</p>
+    </div>
+    <div class="funnel-steps">
+      <div class="funnel-step">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <h3>Awareness — Students discover StudySync</h3>
+          <p>Short-form TikTok and Instagram Reels showing the app in action. StudyTok is a real niche with millions of followers — organic content there reaches the right audience without paid ads.</p>
+        </div>
+      </div>
+      <div class="funnel-step">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <h3>Interest — Free study planner PDF</h3>
+          <p>Students who click the link get a free 4-week Study Planner PDF. To download it, they enter their email. The PDF delivers real value and shows exactly what StudySync automates.</p>
+        </div>
+      </div>
+      <div class="funnel-step">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <h3>Conversion — Download or upgrade</h3>
+          <p>24 hours after the PDF download, a follow-up email goes out: "The planner is useful. The app does it automatically." Direct, not salesy — sent at exactly the moment students hit the planner's limits.</p>
+        </div>
+      </div>
+      <div class="funnel-step">
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <h3>Retention — Streaks, badges, Pro drops</h3>
+          <p>Daily streaks create habit. Badges create progress. Monthly Pro content drops give subscribers a reason to stay. The goal is to make StudySync feel indispensable before the first billing renewal.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>Ready to sync your studies?</h2>
+    <p>Download free and try every feature today. No commitment, no credit card.</p>
+    <div class="btn-actions">
+      <a href="contact.html" class="btn btn-white">Download Free</a>
+      <a href="about.html" class="btn btn-outline" style="border-color:white;color:white">Learn About Us →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><div class="logo-mark">S</div>StudySync</a>
+        <p>The only academic planner built for students from scratch — not adapted from a generic productivity tool.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="product.html">Features</a></li>
+          <li><a href="product.html#pricing">Pricing</a></li>
+          <li><a href="product.html#compare">Compare</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="about.html#mission">Our Mission</a></li>
+          <li><a href="about.html#target">Who We Serve</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get the App</h4>
+        <ul>
+          <li><a href="contact.html">App Store</a></li>
+          <li><a href="contact.html">Google Play</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 StudySync. IB Business Management Capstone — <span>Emiliano Canto Pech</span></span>
+      <span style="opacity:0.5;font-size:0.78rem">Built for students, by students.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggleNav() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+</script>
+</body>
+</html>
